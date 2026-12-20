@@ -1,0 +1,125 @@
+{
+  "business_name": "Apex Ridge Roofing",
+  "owner_name": "Lachlan Brooks",
+  "trade": "Roofing",
+  "schema_type": "RoofingContractor",
+  "tagline": "Trusted Melbourne Roof Restorations, Repairs & Replacements",
+  "phone": "+61 400 123 456",
+  "email": "quotes@apexridgeroofing.com.au",
+  "website_url": "https://apexridgeroofing.com.au",
+  "license_number": "VBA #DB-L 54321",
+  "abn": "12 345 678 901",
+  "years_in_business": 14,
+  "city": "Melbourne",
+  "state": "VIC",
+  "country": "AU",
+  "postcode": "3040",
+  "street_address": "48 Keilor Road, Essendon",
+  "service_areas": [
+    "Essendon",
+    "Moonee Ponds",
+    "Strathmore",
+    "Pascoe Vale",
+    "Ascot Vale",
+    "Keilor East"
+  ],
+  "brand": {
+    "primary_color": "#0F2942",
+    "accent_color": "#F59E0B",
+    "background_color": "#F8FAFC"
+  },
+  "booking_url": "https://cal.com/apex-ridge-roofing/site-inspection",
+  "google_review_url": "https://g.page/r/example-apex-ridge-roofing/review",
+  "crm_api_url": "http://localhost:8787/api/leads",
+  "hours": "Mon-Sat 7:00am - 6:00pm",
+  "guarantee": "10-Year Workmanship Warranty",
+  "services": [
+    {
+      "name": "Roof Restoration",
+      "slug": "roof-restoration",
+      "short_desc": "Full pressure clean, re-bedding, flexible pointing, and 3-coat membrane painting.",
+      "price_min": 3200,
+      "price_max": 7500,
+      "unit": "per roof"
+    },
+    {
+      "name": "Colorbond Roof Replacement",
+      "slug": "colorbond-roof-replacement",
+      "short_desc": "Complete old roof removal and genuine Australian Colorbond steel installation.",
+      "price_min": 14000,
+      "price_max": 32000,
+      "unit": "per roof"
+    },
+    {
+      "name": "Emergency Roof Leak Repairs",
+      "slug": "emergency-roof-leak-repairs",
+      "short_desc": "Same-day leak detection, broken tile replacement, and valley/flashing sealing.",
+      "price_min": 450,
+      "price_max": 1800,
+      "unit": "per job"
+    },
+    {
+      "name": "Gutter & Fascia Replacement",
+      "slug": "gutter-fascia-replacement",
+      "short_desc": "Colorbond quad & square gutters, downpipes, and leaf guard installations.",
+      "price_min": 2400,
+      "price_max": 6000,
+      "unit": "per home"
+    }
+  ],
+  "testimonials": [
+    {
+      "author": "Sarah M.",
+      "suburb": "Essendon",
+      "rating": 5,
+      "service": "Roof Restoration",
+      "quote": "Lachlan and the crew transformed our 30-year-old terracotta roof in three days. Showed up on time, left the yard spotless, and the quote had zero surprises."
+    },
+    {
+      "author": "David K.",
+      "suburb": "Moonee Ponds",
+      "rating": 5,
+      "service": "Emergency Roof Leak Repairs",
+      "quote": "Called them during a heavy storm when water started dripping into the hallway. They were on our roof within 3 hours and fixed the cracked valley permanently."
+    },
+    {
+      "author": "Michelle T.",
+      "suburb": "Strathmore",
+      "rating": 5,
+      "service": "Colorbond Roof Replacement",
+      "quote": "Best tradies we have dealt with. Clear communication via SMS from booking to final handover, and the new Monument Colorbond roof looks incredible."
+    }
+  ],
+  "projects": [
+    {
+      "title": "1980s Tile Roof Full Restoration",
+      "suburb": "Essendon",
+      "service": "Roof Restoration",
+      "before_summary": "Faded concrete tiles, moss buildup, and cracked ridge capping causing minor leaks.",
+      "after_summary": "High-pressure wash, 22 tiles replaced, full re-point, and 3-coat Charcoal satin membrane.",
+      "duration": "3 days"
+    },
+    {
+      "title": "Full Colorbond Surfmist Re-Roof",
+      "suburb": "Strathmore",
+      "service": "Colorbond Roof Replacement",
+      "before_summary": "Rusted corrugated iron sheets with failing insulation and sagging gutters.",
+      "after_summary": "New R1.8 Anticon blanket, Colorbond Surfmist sheets, and matching quad gutters.",
+      "duration": "4 days"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you offer free on-site roof inspections and quotes?",
+      "a": "Yes. We inspect your roof, take photos of any issues, and send a fixed-price written quote within 24 hours."
+    },
+    {
+      "q": "Are you fully licensed and insured?",
+      "a": "Yes, we hold full public liability insurance ($20M) and VBA licensing, backed by our 10-year workmanship warranty."
+    },
+    {
+      "q": "How quickly can you attend an emergency leak?",
+      "a": "We reserve daily slots for urgent leaks across Essendon and surrounding suburbs, typically attending same-day."
+    }
+  ]
+}
